@@ -32,7 +32,7 @@ The project investigates how facial region selection and different rPPG algorith
 
 The live monitoring interface demonstrates facial landmark detection and the extraction of forehead and cheek regions for remote physiological signal analysis.
 
-![PHYSIOVISION AI Live Monitoring](docs/screenshots/live_monitoring.png)
+![PHYSIOVISION AI Live Monitoring](docs/screenshots/Facial_Mesh_Monitor.png)
 
 ### Research Evaluation
 
