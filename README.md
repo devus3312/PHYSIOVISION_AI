@@ -26,6 +26,44 @@ The project investigates how facial region selection and different rPPG algorith
 6. **Heart rate estimation:** Analyse processed signals to estimate beats per minute (BPM).
 7. **Visualisation:** Display monitoring information and signal-processing results.
 
+## Project Visualisation
+
+### Live Facial Monitoring
+
+The live monitoring interface demonstrates facial landmark detection and the extraction of forehead and cheek regions for remote physiological signal analysis.
+
+![PHYSIOVISION AI Live Monitoring](docs/screenshots/live_monitoring.png)
+
+### Research Evaluation
+
+The research dashboard provides visual comparisons of the implemented rPPG methods across different facial regions.
+
+#### Method Comparison
+
+![Method and Region Comparison](docs/screenshots/method_comparison.png)
+
+#### Evaluation Metrics
+
+**Mean Absolute Error (MAE)**
+
+![MAE Comparison](docs/screenshots/mae_comparison.png)
+
+**Root Mean Square Error (RMSE)**
+
+![RMSE Comparison](docs/screenshots/rmse_comparison.png)
+
+**Pearson Correlation**
+
+![Correlation Comparison](docs/screenshots/correlation_comparison.png)
+
+#### Recording-wise Evaluation
+
+![Recording-wise Evaluation](docs/screenshots/recording_wise_evaluation.png)
+
+#### Dataset Processing Summary
+
+![Dataset Summary](docs/screenshots/dataset_summary.png)
+
 ## Methods
 
 The current implementation explores three rPPG approaches:
