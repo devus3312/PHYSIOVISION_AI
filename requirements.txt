@@ -1,0 +1,11 @@
+numpy
+scipy
+opencv-python
+mediapipe
+pandas
+matplotlib
+plotly
+streamlit
+torch
+scikit-learn
+tqdm

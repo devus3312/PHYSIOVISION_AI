@@ -1,0 +1,32 @@
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Dataset files
+datasets/
+
+# Generated research results
+results/
+
+# Large dependency archive
+requirements.zip
+
+# Local secrets
+.streamlit/secrets.toml
+.env
+.env.*
+
+# IDE and operating system files
+.vscode/
+.DS_Store
+Thumbs.db
+# Old experimental backups
+dashboard/live_processor_backup.py
+dashboard/live_processor_slow.py
+dashboard/live_processor_slow_backup.py
+tests/live_heart_rate_working_backup.py
+tests/test_live_heart_rate copy.py
