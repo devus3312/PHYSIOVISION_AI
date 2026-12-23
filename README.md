@@ -29,7 +29,6 @@ The project investigates how facial region selection and different rPPG algorith
 ## Project Visualisation
 
 ### Live System Demonstration
-
 ![PHYSIOVISION AI Live Demo](docs/screenshots/PHYSIOVISION_AI_Live_Demo.gif)
 
 *Live demonstration of the PHYSIOVISION AI contactless heart rate monitoring system.*
